@@ -1,0 +1,10 @@
+# Binaries
+window_join
+akari
+helicopters
+*.o
+*.out
+*.exe
+
+# Editor
+.vscode/
